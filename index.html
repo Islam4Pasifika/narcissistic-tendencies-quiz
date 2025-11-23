@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Narcissistic Tendencies Quiz – How Deep Is Your Reflection?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Splash Screen -->
+    <div class="splash-screen" id="splashScreen">
+      <div class="splash-wrapper">
+        <div class="splash-header">
+        <h1>🧠 Narcissistic Tendencies Quiz</h1>
+        <div class="subtitle">How Deep Is Your Reflection?</div>
+        <div class="subtitle">
+          🔥 <em>Red & Black Dark Psychology Edition</em>
+        </div>
+        <div class="author">Designed by <strong><a href="https://www.tiktok.com/@samoan_muslim" target="_blank" rel="noopener noreferrer">@SamoanMuslim</a></strong></div>
+      </div>
+
+      <div class="splash-intro">
+        <h2>🎯 Welcome</h2>
+        <p>
+          This interactive quiz explores narcissistic personality traits
+          through 20 carefully crafted questions. Answer honestly to discover
+          insights about your personality profile.
+        </p>
+      </div>
+
+      <div class="splash-rules">
+        <h2>📋 How to Play</h2>
+        <ul>
+          <li>
+            <strong>Answer honestly</strong> — Choose the option that best
+            matches how you <em>usually</em> behave or feel.
+          </li>
+          <li>
+            <strong>Points system</strong> — Each option earns points (0–3).
+            Higher points indicate stronger narcissistic tendencies.
+          </li>
+          <li>
+            <strong>Take your time</strong> — There's no time limit. Answer at
+            your own pace.
+          </li>
+          <li>
+            <strong>Complete all questions</strong> — You must answer all 20
+            questions to see your results.
+          </li>
+          <li>
+            <strong>No data stored</strong> — Your answers are not saved.
+            Refresh the page to start over.
+          </li>
+        </ul>
+      </div>
+
+      <div class="splash-scoring">
+        <h2>💀 Scoring Breakdown</h2>
+        <div class="scoring-preview">
+          <div class="score-range">
+            <span class="score-emoji">🖤</span>
+            <span class="score-range-text"
+              ><strong>0–15:</strong> Low Narcissistic Traits</span
+            >
+          </div>
+          <div class="score-range">
+            <span class="score-emoji">❤️</span>
+            <span class="score-range-text"
+              ><strong>16–30:</strong> Balanced Traits</span
+            >
+          </div>
+          <div class="score-range">
+            <span class="score-emoji">🔥</span>
+            <span class="score-range-text"
+              ><strong>31–45:</strong> High Narcissistic Traits</span
+            >
+          </div>
+          <div class="score-range">
+            <span class="score-emoji">💀</span>
+            <span class="score-range-text"
+              ><strong>46–60:</strong> Extreme / Grandiose Narcissism</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="splash-disclaimer">
+        <p>
+          <em
+            >⚠️ Note: This quiz is for entertainment and self-awareness only —
+            not a clinical diagnosis.</em
+          >
+        </p>
+      </div>
+
+      <button class="splash-button" onclick="closeSplash()">
+        Begin Quiz 🔥
+      </button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="progress-container" id="progressContainer">
+        <div class="progress-header">
+          <div class="progress-text" id="progressText">Question 0 of 20</div>
+          <div class="progress-percentage" id="progressPercentage">
+            0% Complete
+          </div>
+        </div>
+        <div class="progress-bar-wrapper">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div class="quiz-container" id="quizContainer">
+        <!-- Questions will be inserted here by JavaScript -->
+      </div>
+
+      <div class="button-container">
+        <button
+          id="submitBtn"
+          onclick="calculateScore()"
+          disabled
+          style="display: none"
+        >
+          Submit Answers
+        </button>
+        <button id="resetBtn" onclick="resetQuiz()" style="display: none">
+          Reset Quiz
+        </button>
+      </div>
+
+      <div class="results" id="results">
+        <h2>Your Results</h2>
+        <div class="score-display" id="scoreDisplay"></div>
+        <div class="level-display" id="levelDisplay"></div>
+        <div class="interpretation" id="interpretation"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
